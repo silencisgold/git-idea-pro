@@ -1,0 +1,7 @@
+<idea-plugin>
+ <id>icu.silencis.git.tools</id><name>Git 图形操作</name><version>1.0.0</version><vendor>silencisgold</vendor>
+ <idea-version since-build="241"/>
+ <description><![CDATA[常用 Git 命令的图形化操作。包含配置、仓库、提交、差异、分支、远程、历史、回退、Stash、标签、未跟踪文件、文件标记、交互式变基、二分查找、工作区、归档及文本筛选。无需输入命令。]]></description>
+ <depends>com.intellij.modules.platform</depends><depends>Git4Idea</depends>
+ <actions><group id="SilencisGit" text="Git 图形操作" popup="true" class="icu.silencis.git.GitMenu"><add-to-group group-id="Git.Menu" anchor="last"/><add-to-group group-id="ToolsMenu" anchor="last"/><add-to-group group-id="ProjectViewPopupMenu" anchor="last"/></group></actions>
+</idea-plugin>
